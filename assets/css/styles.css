@@ -27,8 +27,8 @@ p { color: #c8c4db; }
 }
 .directory > h1 { margin-bottom: 1.5rem; }
 .choices { display: grid; gap: 1rem; }
-.brand-200 { --accent: #82f2ff; --edge: #456cd0; --glow: #183b62; }
-.brand-201 { --accent: #ffb2f6; --edge: #9959b8; --glow: #462253; }
+.brand-200 { --accent: #82f2ff; --edge: #785ac9; --glow: #183b62; }
+.brand-201 { --accent: #d2bbff; --edge: #9068df; --glow: #382761; }
 .choice, .business {
   border: 1px solid var(--edge);
   border-radius: 1.25rem;
@@ -56,16 +56,14 @@ p { color: #c8c4db; }
   pointer-events: none;
 }
 .choice-caption {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: .75rem;
-  padding: 1rem;
+  position: relative;
+  text-align: center;
+  padding: 1rem 2.25rem;
   border-top: 1px solid var(--edge);
 }
 .choice h2 { font-size: clamp(1.125rem, 3vw, 1.65rem); }
 .choice p, .business header p { margin-top: .35rem; }
-.arrow { color: var(--accent); font-size: 1.4rem; }
+.arrow { position: absolute; inset-inline-end: .75rem; top: 50%; transform: translateY(-50%); color: var(--accent); font-size: 1.4rem; }
 .profile { max-width: 37rem; padding-top: clamp(1rem, 5vw, 3rem); }
 .back {
   display: inline-flex;
@@ -99,5 +97,5 @@ p { color: #c8c4db; }
 .status { margin-top: 1rem; text-align: center; }
 @media (min-width: 42rem) {
   .choices { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .choice-caption { padding: 1.25rem; }
+  .choice-caption { padding-block: 1.25rem; }
 }
